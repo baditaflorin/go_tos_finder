@@ -1,9 +1,10 @@
 package main
 
 import (
-	"regexp"
 	"strings"
 	"unicode/utf8"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Vendored (adapted) from go_legal_entity's entity.go / entity_clean.go /

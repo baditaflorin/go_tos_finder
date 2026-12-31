@@ -1,6 +1,6 @@
 package main
 
-import "regexp"
+import regexp "github.com/wasilibs/go-re2"
 
 // This file is vendored (and lightly adapted) from go_legal_entity's vat.go
 // (v1.10.14) — a mature, real-data-tested VAT/register-ID identifier table

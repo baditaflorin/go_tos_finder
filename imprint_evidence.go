@@ -4,10 +4,10 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
-	"regexp"
 	"sort"
 	"strings"
 
+	regexp "github.com/wasilibs/go-re2"
 	"golang.org/x/net/html"
 )
 

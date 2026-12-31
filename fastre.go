@@ -2,10 +2,11 @@ package main
 
 import (
 	"html"
-	"regexp"
 	"regexp/syntax"
 	"strings"
 	"unicode/utf8"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // This file holds the CPU-oriented text primitives of the detector.

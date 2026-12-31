@@ -4,6 +4,7 @@ go 1.26.0
 
 require (
 	github.com/baditaflorin/go-common v0.143.1
+	github.com/wasilibs/go-re2 v1.13.0
 	golang.org/x/net v0.64.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/text v0.44.0

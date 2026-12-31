@@ -2,10 +2,11 @@ package main
 
 import (
 	"net/url"
-	"regexp"
 	"strings"
 	"unicode"
 	"unicode/utf8"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Candidate normalisation, applied once to every candidate extractImprintCandidates

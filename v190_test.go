@@ -13,12 +13,13 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"net/url"
-	"regexp"
 	"runtime"
 	"strings"
 	"sync"
 	"testing"
 	"time"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // --- fastRE: the prefilter must never change what a regexp matches -----------

@@ -1,9 +1,10 @@
 package main
 
 import (
-	"regexp"
 	"strings"
 	"unicode"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Country refinement from signals other than the legal-form suffix. A suffix is a weak, shared
