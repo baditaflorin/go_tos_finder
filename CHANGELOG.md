@@ -1,3 +1,13 @@
+## 1.9.21 — 2026-12-31
+
+### Changed
+- perf: use RE2 (go-re2) instead of Go's regexp, 6.7 → 3.9 ms CPU a page (#107)
+- docs(claude): refresh CLAUDE.md from the services-registry canonical ff145570c [skip ci]
+- chore(deps): bump github.com/baditaflorin/go-common to v0.143.1 (#105)
+- chore(deps): bump github.com/baditaflorin/go-common to v0.142.1 (#103)
+- docs(claude): refresh CLAUDE.md from the services-registry canonical 56d9de37f [skip ci]
+- docs(claude): refresh CLAUDE.md from the services-registry canonical e992ee420 [skip ci]
+
 ## 1.9.20 — 2026-11-20
 
 - Add authenticated saved-page parsing with capture receipts. Links to published terms, privacy policies and legal notices.
