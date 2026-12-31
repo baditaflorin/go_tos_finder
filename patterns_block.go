@@ -1,8 +1,9 @@
 package main
 
 import (
-	regexp "github.com/wasilibs/go-re2"
 	"strings"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // homepageBlockRE matches the small, closed set of bot-block / WAF-challenge

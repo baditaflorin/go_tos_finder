@@ -2,9 +2,10 @@ package main
 
 import (
 	"encoding/hex"
-	regexp "github.com/wasilibs/go-re2"
 	"strings"
 	"unicode"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // This file is the go_tos_finder-native orchestration layer on top of the

@@ -1,8 +1,9 @@
 package main
 
 import (
-	regexp "github.com/wasilibs/go-re2"
 	"strings"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Confidence bands for a discovered/verified document.

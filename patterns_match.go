@@ -1,8 +1,8 @@
 package main
 
 import (
-	"golang.org/x/text/unicode/norm"
 	regexp "github.com/wasilibs/go-re2"
+	"golang.org/x/text/unicode/norm"
 )
 
 // matchTextOrScript reports whether s matches either the ASCII-anchored

@@ -2,10 +2,11 @@ package main
 
 import (
 	"html"
-	regexp "github.com/wasilibs/go-re2"
 	"strings"
 	"unicode"
 	"unicode/utf8"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Japanese e-commerce disclosure pages often use key/value tables whose

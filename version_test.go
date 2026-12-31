@@ -2,8 +2,9 @@ package main
 
 import (
 	"os"
-	regexp "github.com/wasilibs/go-re2"
 	"testing"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 var serviceVersionPattern = regexp.MustCompile(`(?m)^version:\s*["']?([^"'\s#]+)["']?\s*(?:#.*)?$`)

@@ -1,8 +1,9 @@
 package main
 
 import (
-	regexp "github.com/wasilibs/go-re2"
 	"strings"
+
+	regexp "github.com/wasilibs/go-re2"
 )
 
 // Austrian imprint refinements (real-evidence round, 2026-10-14, 200 live .at
