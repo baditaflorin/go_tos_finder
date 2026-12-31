@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"sort"
 	"strings"
 

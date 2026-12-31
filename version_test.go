@@ -2,7 +2,7 @@ package main
 
 import (
 	"os"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"testing"
 )
 

@@ -2,7 +2,7 @@ package main
 
 import (
 	"encoding/hex"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"strings"
 	"unicode"
 )

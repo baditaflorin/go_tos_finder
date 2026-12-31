@@ -2,7 +2,7 @@ package main
 
 import (
 	"html"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"regexp/syntax"
 	"strings"
 	"unicode/utf8"

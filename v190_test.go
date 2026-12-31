@@ -13,7 +13,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"net/url"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"runtime"
 	"strings"
 	"sync"

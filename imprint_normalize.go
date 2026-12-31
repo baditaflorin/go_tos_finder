@@ -2,7 +2,7 @@ package main
 
 import (
 	"net/url"
-	"regexp"
+	regexp "github.com/wasilibs/go-re2"
 	"strings"
 	"unicode"
 	"unicode/utf8"
